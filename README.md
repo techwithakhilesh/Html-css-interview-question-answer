@@ -693,6 +693,5 @@ Always reserve layout space.
 - CSS architecture
 - Core Web Vitals
 
-:contentReference[oaicite:10]{index=10}
 
----
+
